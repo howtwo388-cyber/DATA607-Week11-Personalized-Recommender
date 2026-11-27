@@ -1,0 +1,77 @@
+
+/* DATA 607 - Assignment 10B */
+/* Nobel Prize Data Analysis */
+
+/* Main document width and spacing */
+#quarto-content {
+  line-height: 1.65;
+}
+
+main.content {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* Justify report paragraphs */
+main.content p,
+main.content li {
+  text-align: justify !important;
+  text-justify: inter-word;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+/* Headings */
+main.content h1,
+main.content h2,
+main.content h3 {
+  text-align: left !important;
+  line-height: 1.3;
+}
+
+/* Tables - full width */
+main.content table {
+  width: 100% !important;
+  max-width: 100% !important;
+  font-size: 0.9rem;
+  table-layout: auto;
+}
+
+/* Table cells */
+main.content th,
+main.content td {
+  padding: 10px 14px;
+  vertical-align: middle;
+  text-align: left;
+}
+
+/* Charts and figures */
+main.content .cell-output-display img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Code blocks */
+main.content pre {
+  font-size: 0.85rem;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  main.content {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  main.content table {
+    font-size: 0.8rem;
+  }
+
+  main.content th,
+  main.content td {
+    padding: 7px 9px;
+  }
+}
