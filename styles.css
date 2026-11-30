@@ -1,21 +1,39 @@
 
-/* DATA 607 - Assignment 10B */
-/* Nobel Prize Data Analysis */
+/* =====================================================
+   DATA 607 - Assignment 11
+   Personalized Recommender System
+   Code Base
+   ===================================================== */
 
-/* Main document width and spacing */
+
+/* =====================================================
+   1. MAIN DOCUMENT LAYOUT
+   ===================================================== */
+
 #quarto-content {
   line-height: 1.65;
 }
 
+/* Prevent content from overlapping the Table of Contents */
+
 main.content {
-  max-width: 1000px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 24px;
-  padding-right: 24px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+
+  margin-left: 0;
+  margin-right: 0;
+
+  padding-left: 16px;
+  padding-right: 16px;
 }
 
-/* Justify report paragraphs */
+
+/* =====================================================
+   2. PARAGRAPHS AND TEXT
+   ===================================================== */
+
 main.content p,
 main.content li {
   text-align: justify !important;
@@ -24,43 +42,141 @@ main.content li {
   margin-bottom: 1rem;
 }
 
-/* Headings */
+
+/* =====================================================
+   3. HEADINGS
+   ===================================================== */
+
 main.content h1,
 main.content h2,
 main.content h3 {
   text-align: left !important;
   line-height: 1.3;
+  overflow-wrap: break-word;
 }
 
-/* Tables - full width */
+
+/* =====================================================
+   4. TABLES
+   ===================================================== */
+
+/* Keep tables within the available document width */
+
 main.content table {
-  width: 100% !important;
+  width: auto !important;
   max-width: 100% !important;
+
   font-size: 0.9rem;
   table-layout: auto;
+
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* Table cells */
+
 main.content th,
 main.content td {
   padding: 10px 14px;
   vertical-align: middle;
   text-align: left;
+
+  overflow-wrap: anywhere;
+  word-break: normal;
 }
 
-/* Charts and figures */
-main.content .cell-output-display img {
+/* Prevent large tables from covering the TOC */
+
+main.content .cell-output-display {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+/* Responsive tables from kableExtra */
+
+main.content .table-responsive {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+/* =====================================================
+   5. CHARTS AND FIGURES
+   ===================================================== */
+
+main.content .cell-output-display img,
+main.content figure img {
+  display: block;
   max-width: 100%;
   height: auto;
+
+  margin-left: auto;
+  margin-right: auto;
 }
 
-/* Code blocks */
+
+/* =====================================================
+   6. CODE BLOCKS
+   ===================================================== */
+
 main.content pre {
+  max-width: 100%;
+  overflow-x: auto;
   font-size: 0.85rem;
 }
 
-/* Responsive layout */
+main.content code {
+  overflow-wrap: anywhere;
+}
+
+
+/* =====================================================
+   7. TABLE OF CONTENTS
+   ===================================================== */
+
+/* Prevent long TOC headings from overflowing */
+
+#TOC {
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+#TOC a {
+  overflow-wrap: anywhere;
+}
+
+
+/* =====================================================
+   8. MEDIUM SCREEN RESPONSIVE LAYOUT
+   ===================================================== */
+
+/* Hide the right TOC when there is insufficient space */
+
+@media (max-width: 1199px) {
+
+  #quarto-margin-sidebar {
+    display: none !important;
+  }
+
+  main.content {
+    max-width: 100%;
+    min-width: 0;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+}
+
+
+/* =====================================================
+   9. MOBILE RESPONSIVE LAYOUT
+   ===================================================== */
+
 @media (max-width: 768px) {
+
   main.content {
     padding-left: 12px;
     padding-right: 12px;
@@ -74,4 +190,9 @@ main.content pre {
   main.content td {
     padding: 7px 9px;
   }
+
+  main.content pre {
+    font-size: 0.78rem;
+  }
+
 }
