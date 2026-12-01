@@ -73,7 +73,18 @@ This comparison demonstrates how collaborative filtering can change recommendati
 - [x] Code Base
 - [x] Model Evaluation
 - [x] Comparison with Assignment 3A
-- [ ] Video Presentation
+- [x] Video Presentation
+
+## Video Explainer
+
+**RPubs Video Presentation:**
+https://rpubs.com/howtwo3/DATA607-Week11-Video
+
+**YouTube Video:**
+https://youtu.be/x7SjLRXnbnw
+
+**Code Base:**
+https://rpubs.com/howtwo3/DATA607-Week11-CodeBase
 
 ## Tools and Technologies
 
